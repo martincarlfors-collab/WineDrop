@@ -12,8 +12,8 @@
       "avgScore": 88.2
     },
     {
-      "week": "2026-48",
-      "count": 390,
+      "week": "2026-49",
+      "count": 413,
       "avgScore": null
     }
   ],
@@ -26,6 +26,11 @@
     {
       "name": "La Spinetta",
       "count": 5,
+      "avgScore": null
+    },
+    {
+      "name": "G.D. Vajra",
+      "count": 4,
       "avgScore": null
     },
     {
@@ -46,6 +51,16 @@
     {
       "name": "Terre del Barolo",
       "count": 4,
+      "avgScore": null
+    },
+    {
+      "name": "Ricasoli 1141",
+      "count": 3,
+      "avgScore": null
+    },
+    {
+      "name": "WG Dönnhoff",
+      "count": 3,
       "avgScore": null
     },
     {
@@ -114,32 +129,17 @@
       "avgScore": 85.5
     },
     {
-      "name": "Louis Roederer",
+      "name": "Ridge Vineyards",
       "count": 2,
       "avgScore": null
     },
     {
-      "name": "Bollinger",
+      "name": "Vasse Felix",
       "count": 2,
       "avgScore": null
     },
     {
-      "name": "Bodega Noemia",
-      "count": 2,
-      "avgScore": null
-    },
-    {
-      "name": "WG Georg Breuer",
-      "count": 2,
-      "avgScore": null
-    },
-    {
-      "name": "Dom. de la Côte",
-      "count": 2,
-      "avgScore": null
-    },
-    {
-      "name": "Az. Agr. Antoniolo",
+      "name": "Riecine",
       "count": 2,
       "avgScore": null
     }
