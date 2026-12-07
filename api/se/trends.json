@@ -12,8 +12,8 @@
       "avgScore": 88.2
     },
     {
-      "week": "2026-49",
-      "count": 413,
+      "week": "2026-50",
+      "count": 426,
       "avgScore": null
     }
   ],
@@ -24,12 +24,17 @@
       "avgScore": null
     },
     {
-      "name": "La Spinetta",
-      "count": 5,
+      "name": "Ridge Vineyards",
+      "count": 6,
       "avgScore": null
     },
     {
-      "name": "G.D. Vajra",
+      "name": "La Spinetta",
+      "count": 6,
+      "avgScore": null
+    },
+    {
+      "name": "Tenuta dell'Ornellaia",
       "count": 4,
       "avgScore": null
     },
@@ -54,13 +59,8 @@
       "avgScore": null
     },
     {
-      "name": "Ricasoli 1141",
-      "count": 3,
-      "avgScore": null
-    },
-    {
-      "name": "WG Dönnhoff",
-      "count": 3,
+      "name": "G.D. Vajra",
+      "count": 4,
       "avgScore": null
     },
     {
@@ -75,6 +75,11 @@
     },
     {
       "name": "Trimbach",
+      "count": 3,
+      "avgScore": null
+    },
+    {
+      "name": "Ricasoli 1141",
       "count": 3,
       "avgScore": null
     },
@@ -104,12 +109,12 @@
       "avgScore": null
     },
     {
-      "name": "Alain Brumont",
+      "name": "Az. Agr. Roberto Voerzio",
       "count": 3,
       "avgScore": null
     },
     {
-      "name": "Az. Agr. Roberto Voerzio",
+      "name": "WG Dönnhoff",
       "count": 3,
       "avgScore": null
     },
@@ -129,17 +134,12 @@
       "avgScore": 85.5
     },
     {
-      "name": "Ridge Vineyards",
+      "name": "Henri Bourgeois",
       "count": 2,
-      "avgScore": null
+      "avgScore": 85.0
     },
     {
-      "name": "Vasse Felix",
-      "count": 2,
-      "avgScore": null
-    },
-    {
-      "name": "Riecine",
+      "name": "Marchesi Antinori - Antinori Napa Valley",
       "count": 2,
       "avgScore": null
     }
