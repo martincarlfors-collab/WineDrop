@@ -12,8 +12,8 @@
       "avgScore": 88.2
     },
     {
-      "week": "2026-50",
-      "count": 426,
+      "week": "2026-51",
+      "count": 432,
       "avgScore": null
     }
   ],
@@ -24,12 +24,12 @@
       "avgScore": null
     },
     {
-      "name": "Ridge Vineyards",
-      "count": 6,
+      "name": "La Spinetta",
+      "count": 7,
       "avgScore": null
     },
     {
-      "name": "La Spinetta",
+      "name": "Ridge Vineyards",
       "count": 6,
       "avgScore": null
     },
@@ -64,17 +64,27 @@
       "avgScore": null
     },
     {
+      "name": "Louis Roederer",
+      "count": 3,
+      "avgScore": null
+    },
+    {
+      "name": "Bodegas Roda",
+      "count": 3,
+      "avgScore": null
+    },
+    {
+      "name": "Joseph Drouhin",
+      "count": 3,
+      "avgScore": null
+    },
+    {
       "name": "Vignoble des Cabottes",
       "count": 3,
       "avgScore": null
     },
     {
       "name": "Telmo Rodríguez - Bodega Lanzaga",
-      "count": 3,
-      "avgScore": null
-    },
-    {
-      "name": "Trimbach",
       "count": 3,
       "avgScore": null
     },
@@ -105,16 +115,6 @@
     },
     {
       "name": "Maugeri",
-      "count": 3,
-      "avgScore": null
-    },
-    {
-      "name": "Az. Agr. Roberto Voerzio",
-      "count": 3,
-      "avgScore": null
-    },
-    {
-      "name": "WG Dönnhoff",
       "count": 3,
       "avgScore": null
     },
