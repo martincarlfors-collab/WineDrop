@@ -1,7 +1,23 @@
 {
-  "week": "2026-51",
+  "week": "2026-52",
   "market": "se",
   "wines": [
+    {
+      "name": "Fleur de Passion",
+      "producer": "Diebolt-Vallois",
+      "score": null,
+      "price": 1399.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Silver Oak Cabernet Sauvignon",
+      "producer": "Silver Oak",
+      "score": null,
+      "price": 1299.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
+    },
     {
       "name": "Comtes de Champagne Grands Crus Blanc de Blancs",
       "producer": "Taittinger",
@@ -11,11 +27,19 @@
       "wine_type": "Mousserande"
     },
     {
-      "name": "Townsend Cabernet Sauvignon",
-      "producer": "Marchesi Antinori - Antinori Napa Valley",
+      "name": "Brut Millésimé",
+      "producer": "Charles Heidsieck",
       "score": null,
-      "price": 1099.0,
-      "origin_country": "USA - Kalifornien",
+      "price": 899.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Rosso di Montalcino",
+      "producer": "Biondi-Santi",
+      "score": null,
+      "price": 899.0,
+      "origin_country": "Italien",
       "wine_type": "Rött"
     },
     {
@@ -27,22 +51,6 @@
       "wine_type": "Mousserande"
     },
     {
-      "name": "Extra Brut Extra Old 5",
-      "producer": "Veuve Clicquot",
-      "score": null,
-      "price": 799.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Mousserande"
-    },
-    {
-      "name": "Estate Chardonnay",
-      "producer": "Ridge Vineyards",
-      "score": null,
-      "price": 795.0,
-      "origin_country": "USA - Kalifornien",
-      "wine_type": "Vitt"
-    },
-    {
       "name": "Mersault Narvaux",
       "producer": "Louis Jadot - Dom. Louis Jadot",
       "score": null,
@@ -51,12 +59,12 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "Blanc de Blancs Brut",
-      "producer": "Charles Heidsieck",
+      "name": "Costasera",
+      "producer": "Masi Agricola",
       "score": null,
-      "price": 749.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Mousserande"
+      "price": 699.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
     },
     {
       "name": "Cabernet Sauvignon Reserve",
@@ -67,35 +75,11 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Spécial Club Brut",
-      "producer": "Marc Hébrart",
-      "score": null,
-      "price": 669.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Mousserande"
-    },
-    {
-      "name": "A26 Chardonnay",
-      "producer": "Marchesi Antinori - Antinori Napa Valley",
+      "name": "Cuvée Réservée",
+      "producer": "Dom. du Pégau",
       "score": null,
       "price": 599.0,
-      "origin_country": "USA - Kalifornien",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Lytton Springs",
-      "producer": "Ridge Vineyards",
-      "score": null,
-      "price": 595.0,
-      "origin_country": "USA - Kalifornien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Geyserville Vineyard",
-      "producer": "Ridge Vineyards",
-      "score": null,
-      "price": 595.0,
-      "origin_country": "USA - Kalifornien",
+      "origin_country": "Frankrike",
       "wine_type": "Rött"
     },
     {
@@ -105,6 +89,14 @@
       "price": 579.0,
       "origin_country": "Frankrike",
       "wine_type": "Mousserande"
+    },
+    {
+      "name": "Le Serre Nuove dell'Ornellaia",
+      "producer": "Tenuta dell'Ornellaia",
+      "score": null,
+      "price": 549.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
     },
     {
       "name": "Guidalberto",
@@ -123,6 +115,30 @@
       "wine_type": "Rött"
     },
     {
+      "name": "Clonal Selection Chardonnay",
+      "producer": "Richard Kershaw Wines",
+      "score": null,
+      "price": 499.0,
+      "origin_country": "Sydafrika",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Clonal Selection Pinot Noir",
+      "producer": "Richard Kershaw Wines",
+      "score": null,
+      "price": 499.0,
+      "origin_country": "Sydafrika",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Barolo",
+      "producer": "Vietti",
+      "score": null,
+      "price": 499.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
       "name": "Brut Tradition",
       "producer": "De Sousa & Fils",
       "score": null,
@@ -131,60 +147,12 @@
       "wine_type": "Mousserande"
     },
     {
-      "name": "Volnay Vieilles Vignes",
-      "producer": "Vincent Girardin",
+      "name": "Clos de l'Echo Crescendo",
+      "producer": "Couly-Dutheil",
       "score": null,
-      "price": 499.0,
+      "price": 479.0,
       "origin_country": "Frankrike",
       "wine_type": "Rött"
-    },
-    {
-      "name": "Keyneton Euphonium",
-      "producer": "Henschke",
-      "score": null,
-      "price": 499.0,
-      "origin_country": "Australien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "The Signature",
-      "producer": "Yalumba",
-      "score": null,
-      "price": 499.0,
-      "origin_country": "Australien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Othello",
-      "producer": "Dominus Estate",
-      "score": null,
-      "price": 499.0,
-      "origin_country": "USA - Kalifornien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Lytton Estate Petite Sirah",
-      "producer": "Ridge Vineyards",
-      "score": null,
-      "price": 495.0,
-      "origin_country": "USA - Kalifornien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Grand Cru Blanc de Blancs",
-      "producer": "Champagne Didier Michel",
-      "score": null,
-      "price": 491.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Mousserande"
-    },
-    {
-      "name": "Jadis",
-      "producer": "Henri Bourgeois",
-      "score": null,
-      "price": 489.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Vitt"
     },
     {
       "name": "Habemus Papam",
@@ -195,19 +163,35 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Pernand-Vergelesses Les Combottes",
-      "producer": "Dom. Rapet Père et Fils",
-      "score": null,
-      "price": 459.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Vitt"
-    },
-    {
       "name": "Clos Saint Jean",
       "producer": "Clos Saint Jean",
       "score": null,
       "price": 449.0,
       "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Maranges 1er Cru La Fussière",
+      "producer": "Joseph Drouhin",
+      "score": null,
+      "price": 429.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Forster Pechstein Riesling Grosses Gewächs",
+      "producer": "Reichsrat von Buhl",
+      "score": null,
+      "price": 399.0,
+      "origin_country": "Tyskland",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Gran Clos",
+      "producer": "Cellers Fuentes",
+      "score": null,
+      "price": 399.0,
+      "origin_country": "Spanien",
       "wine_type": "Rött"
     },
     {
@@ -225,6 +209,22 @@
       "price": 399.0,
       "origin_country": "Sydafrika",
       "wine_type": "Rött"
+    },
+    {
+      "name": "Prologue Grand Cru Extra Brut",
+      "producer": "Champagne JM Labruyère",
+      "score": null,
+      "price": 389.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Pouilly-Loché",
+      "producer": "Famille Cordier",
+      "score": null,
+      "price": 379.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
     },
     {
       "name": "Estate Pinot Noir",
@@ -248,14 +248,6 @@
       "score": null,
       "price": 369.0,
       "origin_country": "Spanien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Old Vine Zinfandel",
-      "producer": "Seghesio Family Vineyards",
-      "score": null,
-      "price": 369.0,
-      "origin_country": "USA - Kalifornien",
       "wine_type": "Rött"
     },
     {
@@ -283,22 +275,6 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Blanc de Blancs",
-      "producer": "Contratto",
-      "score": null,
-      "price": 349.0,
-      "origin_country": "Italien",
-      "wine_type": "Mousserande"
-    },
-    {
-      "name": "Chorey-lès-Beaune",
-      "producer": "Maison Poulleau",
-      "score": null,
-      "price": 349.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Viña Bosconia Reserva",
       "producer": "R López de Heredia - Viña Tondonia",
       "score": null,
@@ -315,28 +291,76 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Santa Barbara County Pinot Noir",
-      "producer": "Tyler Winery",
+      "name": "1583 Fefinanes",
+      "producer": "Bodegas del Palacio de Fefiñanes",
       "score": null,
-      "price": 309.0,
-      "origin_country": "USA - Kalifornien",
-      "wine_type": "Rött"
+      "price": 300.0,
+      "origin_country": "Spanien",
+      "wine_type": "Vitt"
     },
     {
-      "name": "Pinot de Diel Brut Rosé",
-      "producer": "Schlossgut Diel",
+      "name": "Riesling Sekt Brut",
+      "producer": "WG Peter Jakob Kühn",
       "score": null,
       "price": 299.0,
       "origin_country": "Tyskland",
       "wine_type": "Mousserande"
     },
     {
-      "name": "Amelia Chardonnay",
-      "producer": "Concha y Toro",
+      "name": "Chardonnay",
+      "producer": "Planeta",
       "score": null,
       "price": 299.0,
-      "origin_country": "Chile",
+      "origin_country": "Italien",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Barolo",
+      "producer": "Tenuta Rocca",
+      "score": null,
+      "price": 299.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Chez Georgette",
+      "producer": "Les Vins Bariolés",
+      "score": null,
+      "price": 289.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Châteauneuf-du-Pape Tradition",
+      "producer": "Cuvée du Vatican",
+      "score": null,
+      "price": 289.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Protos '27",
+      "producer": "Bodegas Protos",
+      "score": null,
+      "price": 289.0,
+      "origin_country": "Spanien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Gramona Imperial",
+      "producer": "Gramona",
+      "score": null,
+      "price": 279.0,
+      "origin_country": "Spanien",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Diego Magaña",
+      "producer": "Dominio de Anza",
+      "score": null,
+      "price": 279.0,
+      "origin_country": "Spanien",
+      "wine_type": "Rött"
     },
     {
       "name": "Etna Bianco",
@@ -347,22 +371,6 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "Estate Chardonnay",
-      "producer": "Paringa Estate",
-      "score": null,
-      "price": 269.0,
-      "origin_country": "Australien",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Tucade",
-      "producer": "Ch. de la Liquière",
-      "score": null,
-      "price": 269.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Pasos de San Martin",
       "producer": "Bordegas Artazu",
       "score": null,
@@ -371,27 +379,51 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Extra Brut Millésimé",
-      "producer": "Dom. Moltès",
+      "name": "Riesling Sekt Reserve",
+      "producer": "WG Steininger",
       "score": null,
-      "price": 259.0,
-      "origin_country": "Frankrike",
+      "price": 249.0,
+      "origin_country": "Österrike",
       "wine_type": "Mousserande"
     },
     {
-      "name": "Cortes de Cima Tinto",
-      "producer": "Cortes de Cima",
+      "name": "Hallgarten Riesling Alte Reben",
+      "producer": "WG Peter Jakob Kühn",
       "score": null,
-      "price": 259.0,
-      "origin_country": "Portugal",
+      "price": 249.0,
+      "origin_country": "Tyskland",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Arbasoak",
+      "producer": "Oxer Wines",
+      "score": null,
+      "price": 249.0,
+      "origin_country": "Spanien",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Morgon Côte du Py",
+      "producer": "Dom. Jean-Marc Burgaud",
+      "score": null,
+      "price": 249.0,
+      "origin_country": "Frankrike",
       "wine_type": "Rött"
     },
     {
-      "name": "Pinot Noir",
-      "producer": "Land of Saints",
+      "name": "Perbacco Langhe Nebbiolo",
+      "producer": "Vietti",
       "score": null,
-      "price": 250.0,
-      "origin_country": "USA - Kalifornien",
+      "price": 249.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Montchenot Gran Reserva 10 Años",
+      "producer": "Bodegas Lopez",
+      "score": null,
+      "price": 249.0,
+      "origin_country": "Argentina",
       "wine_type": "Rött"
     },
     {
@@ -419,20 +451,12 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Romo",
-      "producer": "Dom. des Huards",
+      "name": "Blanc de blancs Brut",
+      "producer": "WG Franz Keller",
       "score": null,
-      "price": 249.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Lalama",
-      "producer": "Dominio do Bibei",
-      "score": null,
-      "price": 249.0,
-      "origin_country": "Spanien",
-      "wine_type": "Rött"
+      "price": 239.0,
+      "origin_country": "Tyskland",
+      "wine_type": "Mousserande"
     },
     {
       "name": "Ch. de Cruzeau blanc",
@@ -459,52 +483,28 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "De La Finca",
-      "producer": "Raventós i Blanc",
-      "score": null,
-      "price": 229.0,
-      "origin_country": "Spanien",
-      "wine_type": "Mousserande"
-    },
-    {
-      "name": "Timorasso",
-      "producer": "La Spinetta",
-      "score": null,
-      "price": 229.0,
-      "origin_country": "Italien",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Monte Carbonare",
-      "producer": "Suavia",
-      "score": null,
-      "price": 229.0,
-      "origin_country": "Italien",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Valgella",
-      "producer": "Sandro Fay",
-      "score": null,
-      "price": 229.0,
-      "origin_country": "Italien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Trudy Ruby Port",
-      "producer": "Niepoort Vinhos",
-      "score": null,
-      "price": 229.0,
-      "origin_country": "Portugal",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Clos la Henry Monopole",
       "producer": "Nicolas Grosbois",
       "score": null,
       "price": 219.0,
       "origin_country": "Frankrike",
       "wine_type": "Rött"
+    },
+    {
+      "name": "Cuvée Amédée Sec",
+      "producer": "Vignoble Brisebarre",
+      "score": null,
+      "price": 209.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Derthona Timorasso",
+      "producer": "Fontanafredda",
+      "score": null,
+      "price": 209.0,
+      "origin_country": "Italien",
+      "wine_type": "Vitt"
     },
     {
       "name": "Steinberg Riesling",
@@ -515,11 +515,43 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "Cabernet Sauvignon",
-      "producer": "Bodega y Cavas de Weinert",
+      "name": "Roussette de Savoie Altesse",
+      "producer": "Dom. Chevallier Bernard",
       "score": null,
-      "price": 209.0,
-      "origin_country": "Argentina",
+      "price": 199.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Riesling Superiore Valle di Cembra",
+      "producer": "Cantina Cembra",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Italien",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Ch. Balac Cru Bourgeois Supérieur",
+      "producer": "Ch. Balac",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Barbera d'Alba",
+      "producer": "Massolino",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Urbina Selección",
+      "producer": "Bodegas Benito Urbina",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Spanien",
       "wine_type": "Rött"
     },
     {
@@ -539,67 +571,11 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Barbera d'Alba",
-      "producer": "Massolino",
+      "name": "Spätburgunder vom Kalkmergel",
+      "producer": "WG Andres",
       "score": null,
-      "price": 199.0,
-      "origin_country": "Italien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Mielie",
-      "producer": "Testalonga Banditskloof",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Sydafrika",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Mâcon-Bussières Les Clos",
-      "producer": "Joseph Drouhin",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Nebbiolo",
-      "producer": "Le Piane",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Italien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Rosso dei Dardi",
-      "producer": "Alessandro e Gian Natale Fantino",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Italien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Cuvée Le Mourre Vieilles Vignes",
-      "producer": "Dom.Font de Courtedune",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Quintessence de Peybonhomme",
-      "producer": "Ch. Peybonhomme-les-Tours",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Ch. de Braude",
-      "producer": "Ch. de Braude",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Frankrike",
+      "price": 195.0,
+      "origin_country": "Tyskland",
       "wine_type": "Rött"
     },
     {
@@ -608,6 +584,30 @@
       "score": null,
       "price": 195.0,
       "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Côtes du Jura Tradition",
+      "producer": "Dom. Courbet",
+      "score": null,
+      "price": 189.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Urqo Chardonnay del Mirador",
+      "producer": "Urqo Bodega y Viñedos",
+      "score": null,
+      "price": 189.0,
+      "origin_country": "Argentina",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Fado",
+      "producer": "Monterustico",
+      "score": null,
+      "price": 189.0,
+      "origin_country": "Italien",
       "wine_type": "Rött"
     },
     {
@@ -627,19 +627,19 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "Mirgin Reserva",
-      "producer": "Alta Alella",
+      "name": "Riesling Tradition",
+      "producer": "WG Philipp Kuhn",
       "score": null,
-      "price": 189.0,
-      "origin_country": "Spanien",
-      "wine_type": "Mousserande"
+      "price": 179.0,
+      "origin_country": "Tyskland",
+      "wine_type": "Vitt"
     },
     {
-      "name": "Chianti Classico",
-      "producer": "Tenuta di Capraia",
+      "name": "Village Pinot Noir",
+      "producer": "Paul Cluver Wines",
       "score": null,
-      "price": 189.0,
-      "origin_country": "Italien",
+      "price": 179.0,
+      "origin_country": "Sydafrika",
       "wine_type": "Rött"
     },
     {
@@ -659,28 +659,44 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Ochetti Langhe Nebbiolo",
-      "producer": "Ratti",
+      "name": "Limestone Hill Chardonnay",
+      "producer": "De Wetshof Estate",
       "score": null,
-      "price": 179.0,
+      "price": 169.0,
+      "origin_country": "Sydafrika",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Beaujolais Villages Beaujolais-Lantignié",
+      "producer": "Dom. Dubost",
+      "score": null,
+      "price": 169.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Krems Grüner Veltliner",
+      "producer": "WG Stadt Krems",
+      "score": null,
+      "price": 149.0,
+      "origin_country": "Österrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Campeador du Ch. Roche-Lalande",
+      "producer": "Ch. Roche-Lalande",
+      "score": null,
+      "price": 149.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Sanbastiàn",
+      "producer": "Dacapo",
+      "score": null,
+      "price": 149.0,
       "origin_country": "Italien",
       "wine_type": "Rött"
-    },
-    {
-      "name": "Cinsault Vieilles Vignes",
-      "producer": "Dom.des Tourelles",
-      "score": null,
-      "price": 179.0,
-      "origin_country": "Libanon",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Pepperjack Sparkling Shiraz",
-      "producer": "Saltram - Pepperjack Wines",
-      "score": null,
-      "price": 160.0,
-      "origin_country": "Australien",
-      "wine_type": "Mousserande"
     },
     {
       "name": "Azpilicueta Colección Privada Blanco",
@@ -699,20 +715,20 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Hattenheimer Wisselbrunnen Riesling Kabinett",
-      "producer": "Schloss Reinhartshausen",
-      "score": null,
-      "price": 139.0,
-      "origin_country": "Tyskland",
-      "wine_type": "Vitt"
-    },
-    {
       "name": "Quercioli",
       "producer": "Medici Ermete & Figli",
       "score": null,
       "price": 120.0,
       "origin_country": "Italien",
       "wine_type": "Mousserande"
+    },
+    {
+      "name": "Townsend Cabernet Sauvignon",
+      "producer": "Marchesi Antinori - Antinori Napa Valley",
+      "score": null,
+      "price": 1099.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
     },
     {
       "name": "Ornellaia Bianco",
@@ -1099,6 +1115,14 @@
       "wine_type": "Rött"
     },
     {
+      "name": "Extra Brut Extra Old 5",
+      "producer": "Veuve Clicquot",
+      "score": null,
+      "price": 799.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Mousserande"
+    },
+    {
       "name": "Arnaldo Rivera Villero",
       "producer": "Terre del Barolo",
       "score": null,
@@ -1123,12 +1147,12 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Millésimé Brut",
-      "producer": "Deutz",
+      "name": "Estate Chardonnay",
+      "producer": "Ridge Vineyards",
       "score": null,
-      "price": 799.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Mousserande"
+      "price": 795.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Vitt"
     },
     {
       "name": "Pinot Noir Coastlands Vinyard",
@@ -1137,6 +1161,14 @@
       "price": 795.0,
       "origin_country": "USA - Kalifornien",
       "wine_type": "Rött"
+    },
+    {
+      "name": "Blanc de Blancs Brut",
+      "producer": "Charles Heidsieck",
+      "score": null,
+      "price": 749.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Mousserande"
     },
     {
       "name": "Riesling Grand Cru Geisberg",
@@ -1192,6 +1224,14 @@
       "score": null,
       "price": 679.0,
       "origin_country": "Storbritannien",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Spécial Club Brut",
+      "producer": "Marc Hébrart",
+      "score": null,
+      "price": 669.0,
+      "origin_country": "Frankrike",
       "wine_type": "Mousserande"
     },
     {
@@ -1355,6 +1395,14 @@
       "wine_type": "Rött"
     },
     {
+      "name": "A26 Chardonnay",
+      "producer": "Marchesi Antinori - Antinori Napa Valley",
+      "score": null,
+      "price": 599.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Vitt"
+    },
+    {
       "name": "Boca",
       "producer": "Le Piane",
       "score": null,
@@ -1416,6 +1464,22 @@
       "score": null,
       "price": 599.0,
       "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Lytton Springs",
+      "producer": "Ridge Vineyards",
+      "score": null,
+      "price": 595.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Geyserville Vineyard",
+      "producer": "Ridge Vineyards",
+      "score": null,
+      "price": 595.0,
+      "origin_country": "USA - Kalifornien",
       "wine_type": "Rött"
     },
     {
@@ -1539,20 +1603,44 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Ch. Fonroque",
-      "producer": "Ch. Fonroque",
-      "score": null,
-      "price": 529.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Chablis Premier Cru Mont de Milieu",
       "producer": "Dom. Pinson",
       "score": null,
       "price": 500.0,
       "origin_country": "Frankrike",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Volnay Vieilles Vignes",
+      "producer": "Vincent Girardin",
+      "score": null,
+      "price": 499.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Keyneton Euphonium",
+      "producer": "Henschke",
+      "score": null,
+      "price": 499.0,
+      "origin_country": "Australien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "The Signature",
+      "producer": "Yalumba",
+      "score": null,
+      "price": 499.0,
+      "origin_country": "Australien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Othello",
+      "producer": "Dominus Estate",
+      "score": null,
+      "price": 499.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
     },
     {
       "name": "Pinot Gris Grand Cru Osterberg",
@@ -1619,11 +1707,35 @@
       "wine_type": "Rött"
     },
     {
+      "name": "Lytton Estate Petite Sirah",
+      "producer": "Ridge Vineyards",
+      "score": null,
+      "price": 495.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Grand Cru Blanc de Blancs",
+      "producer": "Champagne Didier Michel",
+      "score": null,
+      "price": 491.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Mousserande"
+    },
+    {
       "name": "Saumagen Riesling Grosses Gewächs",
       "producer": "WG Philipp Kuhn",
       "score": null,
       "price": 490.0,
       "origin_country": "Tyskland",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Jadis",
+      "producer": "Henri Bourgeois",
+      "score": null,
+      "price": 489.0,
+      "origin_country": "Frankrike",
       "wine_type": "Vitt"
     },
     {
@@ -1651,14 +1763,6 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Seven Springs Pinot Noir",
-      "producer": "Evening Land Vineyards",
-      "score": null,
-      "price": 469.0,
-      "origin_country": "USA - Övriga stater",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Bual 15 Years Old",
       "producer": "Cossart Gordon",
       "score": null,
@@ -1669,6 +1773,14 @@
     {
       "name": "Pernand-Vergelesses Clos de la Croix de Pierre blanc",
       "producer": "Louis Jadot - Dom. Louis Jadot",
+      "score": null,
+      "price": 459.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Pernand-Vergelesses Les Combottes",
+      "producer": "Dom. Rapet Père et Fils",
       "score": null,
       "price": 459.0,
       "origin_country": "Frankrike",
@@ -1891,14 +2003,6 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "Pouilly Fuissé 1er Cru \"Vers Cras\"",
-      "producer": "Dom. Trouillet",
-      "score": null,
-      "price": 399.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Vitt"
-    },
-    {
       "name": "Juffer Sonnenuhr Riesling Auslese",
       "producer": "WG Fritz Haag",
       "score": null,
@@ -1961,6 +2065,14 @@
       "price": 371.0,
       "origin_country": "Tyskland",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Old Vine Zinfandel",
+      "producer": "Seghesio Family Vineyards",
+      "score": null,
+      "price": 369.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
     },
     {
       "name": "Barolo",
@@ -2051,14 +2163,6 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Brunello di Montalcino",
-      "producer": "Caparzo",
-      "score": null,
-      "price": 359.0,
-      "origin_country": "Italien",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Barolo",
       "producer": "Diego Conterno",
       "score": null,
@@ -2075,12 +2179,20 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "Chablis Premier Cru Les Montmains",
-      "producer": "Dom. Laroche",
+      "name": "Blanc de Blancs",
+      "producer": "Contratto",
       "score": null,
-      "price": 350.0,
+      "price": 349.0,
+      "origin_country": "Italien",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Chorey-lès-Beaune",
+      "producer": "Maison Poulleau",
+      "score": null,
+      "price": 349.0,
       "origin_country": "Frankrike",
-      "wine_type": "Vitt"
+      "wine_type": "Rött"
     },
     {
       "name": "Lopy",
@@ -2163,12 +2275,12 @@
       "wine_type": "Vitt"
     },
     {
-      "name": "1583 Albariño de Fefiñanes",
-      "producer": "Bodegas del Palacio de Fefiñanes",
+      "name": "Santa Barbara County Pinot Noir",
+      "producer": "Tyler Winery",
       "score": null,
-      "price": 300.0,
-      "origin_country": "Spanien",
-      "wine_type": "Vitt"
+      "price": 309.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
     },
     {
       "name": "Gran Reserva",
@@ -2185,6 +2297,22 @@
       "price": 300.0,
       "origin_country": "Spanien",
       "wine_type": "Rött"
+    },
+    {
+      "name": "Pinot de Diel Brut Rosé",
+      "producer": "Schlossgut Diel",
+      "score": null,
+      "price": 299.0,
+      "origin_country": "Tyskland",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Amelia Chardonnay",
+      "producer": "Concha y Toro",
+      "score": null,
+      "price": 299.0,
+      "origin_country": "Chile",
+      "wine_type": "Vitt"
     },
     {
       "name": "Kiedrich Turmberg Erste Lage Riesling Trocken",
@@ -2321,38 +2449,6 @@
       "price": 299.0,
       "origin_country": "Spanien",
       "wine_type": "Vitt"
-    },
-    {
-      "name": "Schweigen Chardonnay",
-      "producer": "WG Friedrich Becker",
-      "score": null,
-      "price": 299.0,
-      "origin_country": "Tyskland",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "NS della Neve Extra Brut Metodo Classico",
-      "producer": "G.D. Vajra",
-      "score": null,
-      "price": 299.0,
-      "origin_country": "Italien",
-      "wine_type": "Mousserande"
-    },
-    {
-      "name": "Sancerre Côte de Champtin Blanc",
-      "producer": "Dom. Roger Champault",
-      "score": null,
-      "price": 299.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Vitt"
-    },
-    {
-      "name": "Ch. d’Aiguilhe",
-      "producer": "Château d'Aiguilhe",
-      "score": null,
-      "price": 299.0,
-      "origin_country": "Frankrike",
-      "wine_type": "Rött"
     },
     {
       "name": "Barrica Gran Reserva",
@@ -2507,6 +2603,22 @@
       "wine_type": "Rött"
     },
     {
+      "name": "Estate Chardonnay",
+      "producer": "Paringa Estate",
+      "score": null,
+      "price": 269.0,
+      "origin_country": "Australien",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Tucade",
+      "producer": "Ch. de la Liquière",
+      "score": null,
+      "price": 269.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
       "name": "Mâcon-Chardonnay Echenault de Serre",
       "producer": "Domain des Crêts",
       "score": null,
@@ -2529,6 +2641,22 @@
       "price": 262.0,
       "origin_country": "Sverige",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Extra Brut Millésimé",
+      "producer": "Dom. Moltès",
+      "score": null,
+      "price": 259.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Cortes de Cima Tinto",
+      "producer": "Cortes de Cima",
+      "score": null,
+      "price": 259.0,
+      "origin_country": "Portugal",
+      "wine_type": "Rött"
     },
     {
       "name": "Clos Cormerais Inspirations Sur Lie",
@@ -2611,12 +2739,36 @@
       "wine_type": "Rött"
     },
     {
+      "name": "Pinot Noir",
+      "producer": "Land of Saints",
+      "score": null,
+      "price": 250.0,
+      "origin_country": "USA - Kalifornien",
+      "wine_type": "Rött"
+    },
+    {
       "name": "Manchomuelas",
       "producer": "Bodegas Bernabeleva",
       "score": null,
       "price": 250.0,
       "origin_country": "Spanien",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Romo",
+      "producer": "Dom. des Huards",
+      "score": null,
+      "price": 249.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Lalama",
+      "producer": "Dominio do Bibei",
+      "score": null,
+      "price": 249.0,
+      "origin_country": "Spanien",
+      "wine_type": "Rött"
     },
     {
       "name": "Tonschiefer Riesling Trocken",
@@ -2795,12 +2947,44 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Westhofner Riesling Kalk",
-      "producer": "WG Katharina Wechsler",
+      "name": "De La Finca",
+      "producer": "Raventós i Blanc",
       "score": null,
-      "price": 239.0,
-      "origin_country": "Tyskland",
+      "price": 229.0,
+      "origin_country": "Spanien",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Timorasso",
+      "producer": "La Spinetta",
+      "score": null,
+      "price": 229.0,
+      "origin_country": "Italien",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Monte Carbonare",
+      "producer": "Suavia",
+      "score": null,
+      "price": 229.0,
+      "origin_country": "Italien",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Valgella",
+      "producer": "Sandro Fay",
+      "score": null,
+      "price": 229.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Trudy Ruby Port",
+      "producer": "Niepoort Vinhos",
+      "score": null,
+      "price": 229.0,
+      "origin_country": "Portugal",
+      "wine_type": "Rött"
     },
     {
       "name": "Gabaxo",
@@ -2883,14 +3067,6 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Ca' dei Zago Dosaggio Zero",
-      "producer": "Zago",
-      "score": null,
-      "price": 229.0,
-      "origin_country": "Italien",
-      "wine_type": "Mousserande"
-    },
-    {
       "name": "Kaiserstuhl Spätburgunder",
       "producer": "WG Salwey",
       "score": null,
@@ -2939,19 +3115,19 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Rosso di Montalcino",
-      "producer": "Tenuta di Collosorbo",
-      "score": null,
-      "price": 219.0,
-      "origin_country": "Italien",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Navaherreros Garnacha",
       "producer": "Bodegas Bernabeleva",
       "score": null,
       "price": 216.0,
       "origin_country": "Spanien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Cabernet Sauvignon",
+      "producer": "Bodega y Cavas de Weinert",
+      "score": null,
+      "price": 209.0,
+      "origin_country": "Argentina",
       "wine_type": "Rött"
     },
     {
@@ -2992,6 +3168,62 @@
       "score": null,
       "price": 200.0,
       "origin_country": "Österrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Mielie",
+      "producer": "Testalonga Banditskloof",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Sydafrika",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Mâcon-Bussières Les Clos",
+      "producer": "Joseph Drouhin",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Vitt"
+    },
+    {
+      "name": "Nebbiolo",
+      "producer": "Le Piane",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Rosso dei Dardi",
+      "producer": "Alessandro e Gian Natale Fantino",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Cuvée Le Mourre Vieilles Vignes",
+      "producer": "Dom.Font de Courtedune",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Quintessence de Peybonhomme",
+      "producer": "Ch. Peybonhomme-les-Tours",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Frankrike",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Ch. de Braude",
+      "producer": "Ch. de Braude",
+      "score": null,
+      "price": 199.0,
+      "origin_country": "Frankrike",
       "wine_type": "Rött"
     },
     {
@@ -3115,30 +3347,6 @@
       "wine_type": "Rött"
     },
     {
-      "name": "The Misfits Grenache",
-      "producer": "Ken Forrester",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Sydafrika",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Ad Astra",
-      "producer": "Fattoria Nittardi",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Italien",
-      "wine_type": "Rött"
-    },
-    {
-      "name": "Director's Cut Shiraz",
-      "producer": "Heartland Wines",
-      "score": null,
-      "price": 199.0,
-      "origin_country": "Australien",
-      "wine_type": "Rött"
-    },
-    {
       "name": "Bastion de la Luna Albariño",
       "producer": "Forjas del Salnés",
       "score": null,
@@ -3161,6 +3369,22 @@
       "price": 191.0,
       "origin_country": "Sydafrika",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Mirgin Reserva",
+      "producer": "Alta Alella",
+      "score": null,
+      "price": 189.0,
+      "origin_country": "Spanien",
+      "wine_type": "Mousserande"
+    },
+    {
+      "name": "Chianti Classico",
+      "producer": "Tenuta di Capraia",
+      "score": null,
+      "price": 189.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
     },
     {
       "name": "Langhe Nebbiolo Ciabot Russ",
@@ -3195,14 +3419,6 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Classico Superiore",
-      "producer": "Az. Agr. Andrea Felici",
-      "score": null,
-      "price": 189.0,
-      "origin_country": "Italien",
-      "wine_type": "Vitt"
-    },
-    {
       "name": "Museum Marsanne",
       "producer": "Tahbilk",
       "score": null,
@@ -3225,6 +3441,22 @@
       "price": 180.0,
       "origin_country": "Portugal",
       "wine_type": "Vitt"
+    },
+    {
+      "name": "Ochetti Langhe Nebbiolo",
+      "producer": "Ratti",
+      "score": null,
+      "price": 179.0,
+      "origin_country": "Italien",
+      "wine_type": "Rött"
+    },
+    {
+      "name": "Cinsault Vieilles Vignes",
+      "producer": "Dom.des Tourelles",
+      "score": null,
+      "price": 179.0,
+      "origin_country": "Libanon",
+      "wine_type": "Rött"
     },
     {
       "name": "Tres Viñas Blanco Reserva",
@@ -3371,6 +3603,14 @@
       "wine_type": "Rött"
     },
     {
+      "name": "Pepperjack Sparkling Shiraz",
+      "producer": "Saltram - Pepperjack Wines",
+      "score": null,
+      "price": 160.0,
+      "origin_country": "Australien",
+      "wine_type": "Mousserande"
+    },
+    {
       "name": "Brut Nature Organic",
       "producer": "Maria Rigol Ordi",
       "score": null,
@@ -3427,11 +3667,11 @@
       "wine_type": "Rött"
     },
     {
-      "name": "Crianza Blanco",
-      "producer": "Eguren Ugarte",
+      "name": "Hattenheimer Wisselbrunnen Riesling Kabinett",
+      "producer": "Schloss Reinhartshausen",
       "score": null,
-      "price": 149.0,
-      "origin_country": "Spanien",
+      "price": 139.0,
+      "origin_country": "Tyskland",
       "wine_type": "Vitt"
     },
     {

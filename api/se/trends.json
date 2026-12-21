@@ -12,8 +12,8 @@
       "avgScore": 88.2
     },
     {
-      "week": "2026-51",
-      "count": 432,
+      "week": "2026-52",
+      "count": 462,
       "avgScore": null
     }
   ],
@@ -35,6 +35,16 @@
     },
     {
       "name": "Tenuta dell'Ornellaia",
+      "count": 5,
+      "avgScore": null
+    },
+    {
+      "name": "Vietti",
+      "count": 4,
+      "avgScore": 88.5
+    },
+    {
+      "name": "Joseph Drouhin",
       "count": 4,
       "avgScore": null
     },
@@ -59,11 +69,6 @@
       "avgScore": null
     },
     {
-      "name": "G.D. Vajra",
-      "count": 4,
-      "avgScore": null
-    },
-    {
       "name": "Louis Roederer",
       "count": 3,
       "avgScore": null
@@ -74,7 +79,17 @@
       "avgScore": null
     },
     {
-      "name": "Joseph Drouhin",
+      "name": "WG Peter Jakob Kühn",
+      "count": 3,
+      "avgScore": null
+    },
+    {
+      "name": "Fontanafredda",
+      "count": 3,
+      "avgScore": null
+    },
+    {
+      "name": "WG Philipp Kuhn",
       "count": 3,
       "avgScore": null
     },
@@ -85,6 +100,11 @@
     },
     {
       "name": "Telmo Rodríguez - Bodega Lanzaga",
+      "count": 3,
+      "avgScore": null
+    },
+    {
+      "name": "G.D. Vajra",
       "count": 3,
       "avgScore": null
     },
@@ -119,29 +139,9 @@
       "avgScore": null
     },
     {
-      "name": "Vietti",
-      "count": 2,
-      "avgScore": 88.5
-    },
-    {
       "name": "La Rioja Alta",
       "count": 2,
       "avgScore": 87.0
-    },
-    {
-      "name": "Dr Loosen",
-      "count": 2,
-      "avgScore": 85.5
-    },
-    {
-      "name": "Henri Bourgeois",
-      "count": 2,
-      "avgScore": 85.0
-    },
-    {
-      "name": "Marchesi Antinori - Antinori Napa Valley",
-      "count": 2,
-      "avgScore": null
     }
   ]
 }
